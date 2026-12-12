@@ -14,3 +14,6 @@ GitHub üzerindeki bir depoyu bilgisayarımıza kopyalar.
 
 ## Öğrendiklerim
 Git ve GitHub kullanarak projelerimi takip etmeyi ve paylaşmayı öğrendim.
+59bc9d1 Create not.md
+4324ea2 Update README.md
+7677e98 README dosyasini ekle
